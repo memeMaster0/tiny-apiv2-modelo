@@ -1,4 +1,4 @@
-# tiny-apiv2-modelo
+# Template de Requisição à API v2 do Tiny
 
 Modelo de scripts em Python para consumir a API Tiny, com dois modos:
 
